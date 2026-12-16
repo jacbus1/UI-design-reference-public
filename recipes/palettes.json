@@ -1,0 +1,38 @@
+{
+  "glacier": {
+    "base": "#152F50",
+    "primary": "#225BD2",
+    "accent": "#B5D6EF",
+    "surface": "#EAF5FC"
+  },
+  "eclipse": {
+    "base": "#101018",
+    "primary": "#AB97FF",
+    "accent": "#DFFB82",
+    "surface": "#37344C"
+  },
+  "folio": {
+    "base": "#F8F5EA",
+    "primary": "#164C3C",
+    "accent": "#CE6437",
+    "surface": "#D3D2C1"
+  },
+  "tempo": {
+    "base": "#211D29",
+    "primary": "#F8B1CD",
+    "accent": "#C2AFFD",
+    "surface": "#D7F591"
+  },
+  "meridian": {
+    "base": "#041F37",
+    "primary": "#0D4D74",
+    "accent": "#75ECFC",
+    "surface": "#F5D494"
+  },
+  "relay": {
+    "base": "#F5F5F3",
+    "primary": "#121313",
+    "accent": "#FF5621",
+    "surface": "#C7CCC8"
+  }
+}
